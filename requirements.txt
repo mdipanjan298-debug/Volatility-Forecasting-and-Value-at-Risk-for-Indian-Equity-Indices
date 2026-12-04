@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+yfinance>=0.2.40
+reportlab>=4.0      # optional: builds results/report.pdf
+streamlit>=1.30     # optional: interactive dashboard
+statsmodels>=0.14   # optional: only used for ADF p-values if installed
+pytest>=7           # optional: tests
